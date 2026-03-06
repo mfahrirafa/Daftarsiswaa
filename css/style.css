@@ -1,0 +1,75 @@
+body {
+    background-color: #757373;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    color: #9dff1d;
+    text-align: center;
+    margin-bottom: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    table-layout: fixed;
+}
+th, td {
+    padding: 12px;
+    text-align: left; /* Atau 'center' sesuai selera */
+    border-bottom: 1px solid #999;
+    color: rgb(0, 0, 0);
+    word-wrap: break-word;
+}
+thead {
+    background-color: #9dff1d;
+}
+thead th {
+    color: #333; 
+}
+.lulus {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.tidak-lulus {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+.siswa-card {
+    display: none;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: black;
+}
+input[type="text"],
+input[type="number"] {
+  padding: 8px 12px;
+  border: 2px solid #aed6f1;
+  border-radius: 6px;
+  width: 250px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+button {
+    background-color: #aff017;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    filter: brightness(1.1);
+}
+.btn-hapus {
+    background-color: #ff4d4d;
+    padding: 5px 10px;
+    font-size: 12px;
+}
